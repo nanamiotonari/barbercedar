@@ -2,10 +2,10 @@
 /* CSS Document */
 
 img{max-width: 100%;height:auto;}
-a:link{text-decoration: none;color:#1a274d}
-a:visited{text-decoration: none;color:#1a274d}
-a:hover{text-decoration: none;color: #cbd329;}
-a:active{text-decoration: none;color: #cbd329;}
+a:link{text-decoration: none;color:var(--eggshell)}
+a:visited{text-decoration: none;color:var(--eggshell)}
+a:hover{text-decoration: none;color: var(--eggshell)}
+a:active{text-decoration: none;color: var(--golden-orange)}
 
 :root{
 
@@ -39,7 +39,7 @@ a:active{text-decoration: none;color: #cbd329;}
 }
 
 body{
-    /* background-color: var(--evergreen); */
+    background-color: var(--evergreen);
     color: var(--eggshell);
     font-family: var(--jp-font-family), var(--en-font-family);
     font-weight: var(--font-weight);
@@ -75,25 +75,88 @@ p{
     font-size:var(--p-font-size); 
 }
 
+a{
+    font-family: var(--en-font-family);
+    font-size: var(--h5-font-size);
+}
+
+ul {
+    list-style: none;
+}
+
+
 /* header */
 #header{
+    background-color: var(--evergreen);
     max-width: 1200px;
     margin: 0 auto;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    
+   
 }
 
 #nav{
     width: 100%;
+    display: flex;
+    justify-content: center;
+
 }
 
-.nav-logo{
+.header-logo{
+    padding: 10px;
+}
+
+.header-list {
     display: flex;
     justify-content: center;
 }
 
+.header-item {
+    transition: background-color .3s;
+}
 
-div{border: 1px solid #000;}
+.megamenu {
+    background-color: var(--evergreen);
+    height: 0;
+    left: 0;
+    overflow: hidden;
+    position: absolute;
+    text-align: center;
+    transition: height .5s;
+    width: 100%;
+}
+
+.megamenu-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3%;
+    padding: 10px;
+}
+
+nav:hover .megamenu {
+    height: 50px;
+}
+
+.megamenu a{
+    position: relative;
+}
+
+.megamenu a::after{
+    background-color: var(--eggshell);
+    content: "";
+    bottom: -8px;
+    height: 1.5px;
+    left: 0;
+    position: absolute;
+    transform: scale(0, 1);
+    transform-origin: left top;
+    transition: transform .4s;
+    width: 100%;
+}
+
+.megamenu a:hover::after{
+    transform: scale(1, 1);
+}
