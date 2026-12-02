@@ -112,6 +112,14 @@ ul {
     list-style: none;
 }
 
+.h2-line{
+    height: 2px;
+    width: 100px;
+    margin-top: 10px;
+    background-color: var(--golden-orange);
+}
+
+
 /* btn */
 
 .main-btn {
@@ -414,10 +422,105 @@ footer li{
     margin-bottom: 70px;
 }
 
-.h2-line{
-    height: 2px;
-    width: 100px;
-    margin-top: 10px;
-    background-color: var(--golden-orange);
 
+/* stylist */
+
+#stylist{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.stylist-container{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.stylist-img-container{
+    display: flex;
+    margin-top: 30px;
+}
+
+.stylist-img-container h3,
+.stylist-img-container h5{
+    text-shadow: 1px 1px 5px rgba(2, 39, 14, 0.5) ;
+}
+
+.stylist-img-filter{
+    position: relative;
+    width: 300px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    padding: 5px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.stylist-img-filter::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(2, 39, 14, 0.4);
+
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform .3s ease;
+}
+
+.stylist-img-filter:hover::before {
+    transform: scaleX(1);
+}
+
+.stylist-img-filter h3,
+.stylist-img-filter h5 {
+    position: relative;
+    z-index: 1;
+}
+
+.stylist-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.staff-left{
+    background-image: url(/img/staff01.png);
+    background-size: contain;
+    width: 300px;
+    height: 300px;
+}
+
+.staff-mid-left{
+    background-image: url(/img/staff02.png);
+    background-size: contain;
+    width: 300px;
+    height: 300px;
+}
+
+.staff-mid-right{
+    background-image: url(/img/staff03.png);
+    background-size: contain;
+    width: 300px;
+    height: 300px;
+}
+
+.staff-right{
+    background-image: url(/img/staff04.png);
+    background-size: contain;
+    width: 300px;
+    height: 300px;
 }
