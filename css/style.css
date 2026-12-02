@@ -17,6 +17,7 @@ a:active{text-decoration: none;color: var(--golden-orange)}
 
     --en-font-family:"Goblin One", sans-serif;
     --number-font-family:"Vast Shadow", serif;
+    --jp-font-family: "Shippori Antique B1", serif;
 
     --h1-font-size:48px;
     --h2-font-size:36px;
@@ -111,6 +112,51 @@ ul {
     list-style: none;
 }
 
+/* btn */
+
+.main-btn {
+  position: relative;
+  display: block;
+  width: 80px;
+  height: 80px;
+  overflow: hidden;
+}
+
+.main-btn > img {
+  display: block;
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+}
+
+.main-btn-hover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 60px;
+  height: 60px;
+  overflow: hidden;
+
+  opacity: 0;
+  clip-path: inset(0 100% 0 0);
+
+  transition:
+    opacity 0.5s ease,
+    clip-path 0.5s ease;
+}
+
+.main-btn-hover img {
+  display: block;
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+}
+
+.main-btn:hover .main-btn-hover {
+  opacity: 1;
+  clip-path: inset(0 0 0 0);
+}
+
 
 /* header */
 #header{
@@ -133,6 +179,12 @@ ul {
 
 .header-logo{
     padding: 10px;
+}
+
+.header-logo:hover{
+    opacity: 0.8;
+    transition: .3s;
+
 }
 
 .header-list {
@@ -164,7 +216,7 @@ ul {
 }
 
 nav:hover .megamenu {
-    height: 50px;
+    height: 45px;
 }
 
 .megamenu a{
@@ -174,7 +226,7 @@ nav:hover .megamenu {
 .megamenu a::after{
     background-color: var(--eggshell);
     content: "";
-    bottom: -8px;
+    bottom: -5px;
     height: 1.5px;
     left: 0;
     position: absolute;
@@ -194,7 +246,6 @@ nav:hover .megamenu {
 #footer{
     max-width: 1200px;
     margin: 0 auto;
-    border: 1px solid #e80909;;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -234,4 +285,139 @@ footer li{
 
 .copywrite{
     font-size: 10px;
+}
+
+/* MV */
+
+.main-visual{
+    background-image: url(/img/001.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: calc(100vh - 88.93px);
+    padding: 300px 0 0 200px;
+}
+
+.catchcopy{
+    margin-bottom: 20px;
+}
+
+.firstcopy{
+    color: var(--evergreen);
+    background-color: var(--eggshell);
+}
+
+.secondcopy{
+    color: var(--evergreen);
+    background-color: var(--eggshell);
+}
+
+.thirdcopy{
+    color: var(--evergreen);
+    background-color: var(--eggshell);    
+}
+
+/* NEWS */
+
+#news{
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#news p{
+    font-family: var(--jp-font-family);
+}
+
+.news-container{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.news-container h3{
+    margin-right: 50px;
+}
+
+.news-container p{
+    margin-right: 10px;
+}
+
+.read-more-btn{
+    width: 151px;
+    height: 43.8px;
+    background-image: url(/img/sp-name-btn.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#news a:hover{
+    opacity: 0.8;
+    transition: .3s;
+}
+
+/* CONCEPT */
+.concept-img{
+    background-image: url(/img/002.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+}
+
+.concept-filter{
+    background-color: rgba(2, 39, 14, 0.4);
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+}
+
+.concept-container{
+    width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.concept-text{
+    width: 350px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.concept-text h3{
+    font-family: var(--jp-font-family);
+    margin: 70px 0;
+}
+
+.concept-text p{
+    font-family: var(--jp-font-family);
+    margin-bottom: 70px;
+}
+
+.h2-line{
+    height: 2px;
+    width: 100px;
+    margin-top: 10px;
+    background-color: var(--golden-orange);
+
 }
