@@ -1139,6 +1139,9 @@ footer li{
 
 }
 
+.concept-detail-heading{
+    color: var(--eggshell);
+}
 
 .concept-detail-box{
     display: flex;
