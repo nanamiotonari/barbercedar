@@ -1514,6 +1514,10 @@ footer li{
     gap: 30px;
 }
 
+.recruit-text-container a{
+    color: var(--evergreen);
+}
+
 .recruit-text-box{
     display: flex;
     gap: 30px;
