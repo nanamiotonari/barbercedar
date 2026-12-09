@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8">
 <title>タイトル</title>
-<link href="/css/reset.css" rel="stylesheet">
-<link href="/css/style.css" rel="stylesheet">
+<link href="/barbercedar/css/reset.css" rel="stylesheet">
+<link href="/barbercedar/css/style.css" rel="stylesheet">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Goblin+One&family=Shippori+Antique+B1&family=Vast+Shadow&display=swap" rel="stylesheet">
 <!--jQuery本体-->
-<script src="/js/jquery-1.11.2.min.js"></script>
+<script src="/barbercedar/js/jquery-1.11.2.min.js"></script>
 <!-- typed -->
 <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
 <!-- slick -->
-<link rel="stylesheet" type="text/css" href="/js/slick-1.8.1/slick/slick.css">
-<link rel="stylesheet" type="text/css" href="/js/slick-1.8.1/slick/slick-theme.css">
-<script type="text/javascript" src="/js/slick-1.8.1/slick/slick.min.js"></script>
+<link rel="stylesheet" type="text/css" href="/barbercedar/js/slick-1.8.1/slick/slick.css">
+<link rel="stylesheet" type="text/css" href="/barbercedar/js/slick-1.8.1/slick/slick-theme.css">
+<script type="text/javascript" src="/barbercedar/js/slick-1.8.1/slick/slick.min.js"></script>
 <!-- modaal -->
-<link rel="stylesheet" href="/js/Modaal-master/dist/css/modaal.css">
-<script type="text/javascript" src="/js/Modaal-master/dist/js/modaal.min.js"></script>
+<link rel="stylesheet" href="/barbercedar/js/Modaal-master/dist/css/modaal.css">
+<script type="text/javascript" src="/barbercedar/js/Modaal-master/dist/js/modaal.min.js"></script>
 
 <!--ready関数-->
 
@@ -89,18 +89,6 @@ $(".reserve-modal").modaal({
 });
 
 
-// スクロールするとロゴ画像変更
-$(function () {
-  $(window).on("scroll", function () {
-    const sliderHeight = $("#MV").height();
-    if (sliderHeight - 30 < $(this).scrollTop()) {
-      $(".js-header").addClass("headerLogoScroll");
-    } else {
-      $(".js-header").removeClass("headerLogoScroll");
-    }
-  });
-});
-
 });
 
 
@@ -113,32 +101,29 @@ $(function () {
 
 <body>
 
-<header id="header" class="js-header">
+<header id="header" class="">
     <nav id="nav">
         <ul class="header-list">
             <li class="header-item">
-                <a href="/index.html">
-                    <img class="header-logo js-header -before" src="/img/logo_white_fixed.png" alt="ロゴマーク" width="316" height="73">
+                <a href="/barbercedar/index.html">
+                    <img class="header-logo" src="/barbercedar/img/logo_white_fixed.png" alt="ロゴマーク" width="316" height="73">
                 </a>
-                <a href="/index.html">
-                    <img class="header-logo js-header -after" src="/img/logo_green_fixed.png" alt="ロゴマーク" width="316" height="73">
-                </a>
-                <div class="megamenu js-header">
+                <div class="megamenu">
                     <ul class="megamenu-list">
                         <li class="meamenu-item">
-                            <a href="/concept/index.html">CONCEPT</a>
+                            <a href="/barbercedar/concept/index.html">CONCEPT</a>
                         </li>
                         <li class="meamenu-item">
-                            <a href="/stylist/index.html">STYLIST</a>
+                            <a href="/barbercedar/stylist/index.html">STYLIST</a>
                         </li>
                         <li class="meamenu-item">
-                            <a href="/menu/index.html">MENU</a>
+                            <a href="/barbercedar/menu/index.html">MENU</a>
                         </li>
                         <li class="meamenu-item">
-                            <a href="/shop/index.html">SHOP&nbsp;INFO</a>
+                            <a href="/barbercedar/shop/index.html">SHOP&nbsp;INFO</a>
                         </li>
                         <li class="meamenu-item">
-                            <a href="/recruit/index.html">RECRUIT</a>
+                            <a href="/barbercedar/recruit/index.html">RECRUIT</a>
                         </li>
                     </ul>
                 </div>
@@ -162,10 +147,10 @@ $(function () {
         <h3>NEWS</h3>
         <div class="news-box">    
             <p>2026.11.25&nbsp;12月の営業日のお知らせ</p>
-            <div><a href="/news/2026-11-25/index.html"><img src="/img/mini-arrow.png" alt="右矢印のボタン" width="20" height="20" ></a></div>
+            <div><a href="/barbercedar/news/2026-11-25/index.html"><img src="/barbercedar/img/mini-arrow.png" alt="右矢印のボタン" width="20" height="20" ></a></div>
         </div>
     </div>
-    <a href="/news/index.html">
+    <a href="/barbercedar/news/index.html">
         <div class="read-more-btn"><h4>READ MORE</h4></div>
     </a>
 </section>
@@ -178,10 +163,10 @@ $(function () {
                     <div class="h2-line"></div>
                     <h3>飾らず、媚びず、正直に。</h3>
                     <p>細部までこだわり抜く、<br>確かな技術を提供いたします。</p>
-                    <a href="/concept/index.html" class="main-btn">
-                        <img src="/img/btn-default.png" alt="" width="60" height="60">
+                    <a href="/barbercedar/concept/index.html" class="main-btn">
+                        <img src="/barbercedar/img/btn-default.png" alt="" width="60" height="60">
                         <span class="main-btn-hover">
-                            <img src="/img/btn-hover.png" alt="" width="60" height="60">
+                            <img src="/barbercedar/img/btn-hover.png" alt="" width="60" height="60">
                         </span>
                     </a>
                 </div>
@@ -232,30 +217,30 @@ $(function () {
         <div class="sp-slick">
             <div>
                 <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
-                    <img src="/img/MASATO.png" alt="" width="300" height="300">
+                    <img src="/barbercedar/img/MASATO.png" alt="" width="300" height="300">
                 </a>
             </div>
             <div>
                 <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
-                    <img src="/img/SHO.png" alt="" width="300" height="300">
+                    <img src="/barbercedar/img/SHO.png" alt="" width="300" height="300">
                 </a>
             </div>
             <div>
                 <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
-                    <img src="/img/ASUKA.png" alt="" width="300" height="300">
+                    <img src="/barbercedar/img/ASUKA.png" alt="" width="300" height="300">
                 </a>
             </div>
             <div>
                 <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
-                    <img src="/img/ALEX.png" alt="" width="300" height="300">
+                    <img src="/barbercedar/img/ALEX.png" alt="" width="300" height="300">
                 </a>
             </div>
         </div>
         <div class="stylist-main-btn sp-stylist-main-btn">
-            <a href="/stylist/index.html" class="main-btn">
-                <img src="/img/btn-default.png" alt="" width="60" height="60">
+            <a href="/barbercedar/stylist/index.html" class="main-btn">
+                <img src="/barbercedar/img/btn-default.png" alt="" width="60" height="60">
                 <span class="main-btn-hover">
-                    <img src="/img/btn-hover.png" alt="" width="60" height="60">
+                    <img src="/barbercedar/img/btn-hover.png" alt="" width="60" height="60">
                 </span>
             </a>
         </div>
@@ -285,10 +270,10 @@ $(function () {
             </div>
             <div class="menu-right-container">
                 <h2>MENU</h2>
-                    <a href="/menu/index.html" class="main-btn">
-                        <img src="/img/btn-default.png" alt="" width="60" height="60">
+                    <a href="/barbercedar/menu/index.html" class="main-btn">
+                        <img src="/barbercedar/img/btn-default.png" alt="" width="60" height="60">
                         <span class="main-btn-hover">
-                            <img src="/img/btn-hover.png" alt="" width="60" height="60">
+                            <img src="/barbercedar/img/btn-hover.png" alt="" width="60" height="60">
                         </span>
                     </a>
             </div>
@@ -313,10 +298,10 @@ $(function () {
                     <h3>PERM</h3>
                     <p>&yen;7,000～</p>
                 </div>
-                <a href="/menu/index.html" class="sp-menu-btn main-btn">
-                    <img src="/img/btn-default.png" alt="" width="60" height="60">
+                <a href="/barbercedar/menu/index.html" class="sp-menu-btn main-btn">
+                    <img src="/barbercedar/img/btn-default.png" alt="" width="60" height="60">
                     <span class="main-btn-hover">
-                        <img src="/img/btn-hover.png" alt="" width="60" height="60">
+                        <img src="/barbercedar/img/btn-hover.png" alt="" width="60" height="60">
                     </span>
                 </a>
             </div>
@@ -328,10 +313,10 @@ $(function () {
     <div class="shop-info-container">
         <div class="shop-info-left-container">
             <h2>SHOP INFO</h2>
-            <a href="/shop/index.html" class="main-btn">
-                <img src="/img/btn-default.png" alt="" width="60" height="60">
+            <a href="/barbercedar/shop/index.html" class="main-btn">
+                <img src="/barbercedar/img/btn-default.png" alt="" width="60" height="60">
                 <span class="main-btn-hover">
-                    <img src="/img/btn-hover.png" alt="" width="60" height="60">
+                    <img src="/barbercedar/img/btn-hover.png" alt="" width="60" height="60">
                 </span>
             </a>            
         </div>
@@ -424,10 +409,10 @@ $(function () {
                 <p class="text-center">10:00 - 20:00 <span class="jp-font">[ 最終予約受付19:00 ]</span><br>CLOSE TUESDAY</p>
             </div>
         </div>
-        <a href="/shop/index.html" class="sp-shop-info-btn main-btn">
-            <img src="/img/btn-default.png" alt="" width="60" height="60">
+        <a href="/barbercedar/shop/index.html" class="sp-shop-info-btn main-btn">
+            <img src="/barbercedar/img/btn-default.png" alt="" width="60" height="60">
             <span class="main-btn-hover">
-                <img src="/img/btn-hover.png" alt="" width="60" height="60">
+                <img src="/barbercedar/img/btn-hover.png" alt="" width="60" height="60">
             </span>
         </a>
     </div>
@@ -442,17 +427,17 @@ $(function () {
         <div class="reserve-btn-container">
             <div>
                 <a href="https://beauty.hotpepper.jp/" target="_blank" rel="noopener noreferrer" class="reserve-btn" >
-                    <img src="/img/web-default.png" alt="" width="419" height="118">
+                    <img src="/barbercedar/img/web-default.png" alt="" width="419" height="118">
                     <span class="hover-reserve-btn">
-                        <img src="/img/web-hover.png" alt="" width="419" height="118">
+                        <img src="/barbercedar/img/web-hover.png" alt="" width="419" height="118">
                     </span>
                 </a>
             </div>
             <div>
                 <a href="tel:000-0000-0000" class="reserve-btn">
-                    <img src="/img/tel-default.png" alt="" width="419" height="118">
+                    <img src="/barbercedar/img/tel-default.png" alt="" width="419" height="118">
                     <span class="hover-reserve-btn">
-                        <img src="/img/tel-hover.png" alt="" width="419" height="118">
+                        <img src="/barbercedar/img/tel-hover.png" alt="" width="419" height="118">
                     </span>
                 </a>
             </div>
@@ -465,8 +450,8 @@ $(function () {
 
 <footer id="footer">
     <div>
-        <a href="/index.html">
-            <img src="/img/logo_green_fixed.png" alt="ロゴマーク" width="456" height="106" >
+        <a href="/barbercedar/index.html">
+            <img src="/barbercedar/img/logo_green_fixed.png" alt="ロゴマーク" width="456" height="106" >
         </a>
     </div>
     <div class="footer-address">
@@ -475,8 +460,8 @@ $(function () {
         <h5>〒123-4567</h5>
     </div>
     <ul>
-        <li><a href="/news/index.html">NEWS</a></li>
-        <li><a href="/privacy/index.html">PRIVACY POLICY</a></li>
+        <li><a href="/barbercedar/news/index.html">NEWS</a></li>
+        <li><a href="/barbercedar/privacy/index.html">PRIVACY POLICY</a></li>
     </ul>
     <p class="copywrite">&copy;2026&nbsp;BARBER&nbsp;CEDAR</p>
 </footer>
@@ -499,23 +484,23 @@ $(function () {
         <div class="reserve-btn-container">
             <div>
                 <a href="https://beauty.hotpepper.jp/" target="_blank" rel="noopener noreferrer" class="reserve-btn" >
-                    <img src="/img/web-default.png" alt="" width="419" height="118">
+                    <img src="/barbercedar/img/web-default.png" alt="" width="419" height="118">
                     <span class="hover-reserve-btn">
-                        <img src="/img/web-hover.png" alt="" width="419" height="118">
+                        <img src="/barbercedar/img/web-hover.png" alt="" width="419" height="118">
                     </span>
                 </a>
             </div>
             <div>
                 <a href="tel:000-0000-0000" class="reserve-btn">
-                    <img src="/img/tel-default.png" alt="" width="419" height="118">
+                    <img src="/barbercedar/img/tel-default.png" alt="" width="419" height="118">
                     <span class="hover-reserve-btn">
-                        <img src="/img/tel-hover.png" alt="" width="419" height="118">
+                        <img src="/barbercedar/img/tel-hover.png" alt="" width="419" height="118">
                     </span>
                 </a>
             </div>
         </div>
         <div>
-            <p class="jp-font jp-notice">※ご予約についてのお問い合わせは<a href="mailto:abcde@dummy" class="reservation-modal-a">こちら</a>から、個人情報の取り扱いは<a href="/privacy/index.html" class="reservation-modal-a">こちら</a>をご確認ください。</p>
+            <p class="jp-font jp-notice">※ご予約についてのお問い合わせは<a href="mailto:abcde@dummy" class="reservation-modal-a">こちら</a>から、個人情報の取り扱いは<a href="/barbercedar/privacy/index.html" class="reservation-modal-a">こちら</a>をご確認ください。</p>
         </div>
     </div>
 </section>

@@ -267,7 +267,7 @@ ul {
     justify-content: center;
     position: sticky;
     top: 0;
-    z-index: 9998;
+    z-index: 5;
 
 }
 
@@ -340,27 +340,6 @@ nav:hover .megamenu {
 
 .megamenu a:hover::after{
     transform: scale(1, 1);
-}
-
-#header.headerLogoScroll{
-    background-color: var(--eggshell);
-    transition: background-color 0.5s ease-out;
-}
-
-.megamenu.headerLogoScroll{
-    background-color: var(--eggshell);
-    color: var(--evergreen);
-}
-
-
-.header-logo.headerLogoScroll.-before {
-  display : none;
-}
-.header-logo.-after {
-  display : none;
-}
-.header-logo.headerLogoScroll.-after {
-  display : block;
 }
 
 
@@ -1194,6 +1173,10 @@ footer li{
     display: none;
 }
 
+.sp-concept-space{
+    display: none;
+}
+
 @media (width<768px) {
     .pc-concept-top-h2{
         display: none;
@@ -1214,6 +1197,14 @@ footer li{
     .concept-detail-text h2,
     .concept-detail-text p{
         margin-left: 0px;
+    }
+    
+    .sp-concept-space{
+        display: block;
+    }
+
+    .pc-concept-space{
+        display: none;
     }
 
 }
@@ -1286,6 +1277,113 @@ footer li{
 .staff-blank{
     width: 29%;
 
+}
+
+.sp-stylist-top{
+    display: none;
+}
+
+.sp-staff-name{
+    display: none;
+}
+
+.sp-stylist-detail-top{
+    display: none;
+}
+
+#sp-staff-btn{
+    display: none;
+}
+
+@media (width<768px){
+
+    #sp-staff-btn{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 15px;
+    }
+
+    .staff-btn{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+
+    }
+
+    .staff-btn-img{
+        background-image: url(/img/sp-name-btn.png);
+        width: 156.25px;
+        height: 43.75px;
+        background-position: center;
+        background-size: contain ;
+        background-repeat: no-repeat;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .stylist-detail-top{
+        display: none;
+    }
+    .sp-stylist-detail-top{
+        margin-top: 50px;
+        margin-bottom: 100px;
+        padding: 5%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .stylist-top-text{
+        width: 100%;
+        align-items: center;
+        justify-content: center;
+
+    }
+
+    .stylist-top-text h2{
+        text-align: center;
+    }
+
+    .sp-stylist-detail-top h3{
+        margin-bottom: 25px;
+    }
+
+    .stylist-detail-container{
+        flex-direction: column;
+    }
+
+    .staff-box{
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 80px;
+    }
+
+    .staff-text-box{
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .sp-staff-name{
+        display: block;
+        text-align: center;
+    }
+
+    .pc-staff-name{
+        display: none;
+    }
+
+    .stylist-detail-container{
+        margin:0 auto;
+    }
+
+    .staff-img{
+        width: 70%;
+    }
+    
 }
 
 /* 下層menu */
