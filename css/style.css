@@ -1125,7 +1125,6 @@ footer li{
     justify-content: center;
     align-items: center;
     gap: 20px;
-    color: var(--eggshell);
 }
 
 
@@ -1137,6 +1136,7 @@ footer li{
     justify-content: center;
     align-items: center;
     gap: 100px;
+    color: var(--eggshell);
 }
 
 
