@@ -214,7 +214,7 @@ ul {
     position: fixed;
     right: 40px;
     bottom: 40px;
-    background-image: url(/img/reserve-btn.png);
+    background-image: url(/barbercedar/img/reserve-btn.webp);
     width: 96.775px;
     height: 96.775px;
     background-size: contain;
@@ -401,7 +401,7 @@ footer li{
 /* MV */
 
 .main-visual{
-    background-image: url(/img/001.jpg);
+    background-image: url(/barbercedar/img/001.webp);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -484,7 +484,7 @@ footer li{
 .read-more-btn{
     width: 151px;
     height: 43.8px;
-    background-image: url(/img/sp-name-btn.png);
+    background-image: url(/barbercedar/img/sp-name-btn.webp);
     background-size: contain;
     background-repeat: no-repeat;
     display: flex;
@@ -516,7 +516,7 @@ footer li{
 
 /* CONCEPT */
 #TOP-CONCEPT{
-    background-image: url(/img/002.jpg);
+    background-image: url(/barbercedar/img/002.webp);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -639,28 +639,28 @@ footer li{
 }
 
 .staff-left{
-    background-image: url(/img/staff01.png);
+    background-image: url(/barbercedar/img/staff01.webp);
     background-size: contain;
     width: 300px;
     height: 300px;
 }
 
 .staff-mid-left{
-    background-image: url(/img/staff02.png);
+    background-image: url(/barbercedar/img/staff02.webp);
     background-size: contain;
     width: 300px;
     height: 300px;
 }
 
 .staff-mid-right{
-    background-image: url(/img/staff03.png);
+    background-image: url(/barbercedar/img/staff03.webp);
     background-size: contain;
     width: 300px;
     height: 300px;
 }
 
 .staff-right{
-    background-image: url(/img/staff04.png);
+    background-image: url(/barbercedar/img/staff04.webp);
     background-size: contain;
     width: 300px;
     height: 300px;
@@ -740,7 +740,7 @@ footer li{
 /* MENU */
 
 #TOP-MENU{
-    background-image: url(/img/003.jpg);
+    background-image: url(/barbercedar/img/003.webp);
     height: 100vh;
     width: 100%;
     background-size: cover;
@@ -994,7 +994,7 @@ footer li{
 /* reservation */
 
 #reservation{
-    background-image: url(/img/reserve-bg.jpg);
+    background-image: url(/barbercedar/img/reserve-bg.webp);
     height: 100vh;
     background-position: center;
     background-size: cover;
@@ -1103,7 +1103,7 @@ footer li{
 /* 下層concept */
 
 #concept-detail{
-    background-image: url(/img/concept.jpg);
+    background-image: url(/barbercedar/img/concept.webp);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -1212,7 +1212,7 @@ footer li{
 /* 下層stylist */
 
 #stylist-detail{
-    background-image: url(/img/032.jpg);
+    background-image: url(/barbercedar/img/032.webp);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -1313,7 +1313,7 @@ footer li{
     }
 
     .staff-btn-img{
-        background-image: url(/img/sp-name-btn.png);
+        background-image: url(/barbercedar/img/sp-name-btn.webp);
         width: 156.25px;
         height: 43.75px;
         background-position: center;
@@ -1388,7 +1388,7 @@ footer li{
 
 /* 下層menu */
 #menu-detail{
-    background-image: url(/img/menu.jpg);
+    background-image: url(/barbercedar/img/menu.webp);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -1444,7 +1444,7 @@ footer li{
 
 /* 下層SHOP INFO */
 #shop-detail{
-    background-image: url(/img/shopinfo.jpg);
+    background-image: url(/barbercedar/img/shopinfo.webp);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -1475,7 +1475,7 @@ footer li{
 /* 下層recruit */
 
 #recruit-detail{
-    background-image: url(/img/recruit.jpg);
+    background-image: url(/barbercedar/img/recruit.webp);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
