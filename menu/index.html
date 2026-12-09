@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<title>タイトル</title>
+<title>MENU | BARBER CEDAR</title>
 <link href="/barbercedar/css/reset.css" rel="stylesheet">
 <link href="/barbercedar/css/style.css" rel="stylesheet">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -49,14 +49,22 @@ $(".reserve-modal").modaal({
     }
 });
 
+// ページ遷移
+ 'use strict';
+  $(window).on('load',function(){
+    $('body').addClass('appear');
+   });
+
 });
+
 
 
 </script>
 
 </head>
 
-<body>
+<body class="move ttb">
+<div class="animation-bg"></div>
 
 <header id="header">
     <nav id="nav">
