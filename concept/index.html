@@ -11,21 +11,52 @@
 <link href="https://fonts.googleapis.com/css2?family=Goblin+One&family=Shippori+Antique+B1&family=Vast+Shadow&display=swap" rel="stylesheet">
 <!--jQuery本体-->
 <script src="/js/jquery-1.11.2.min.js"></script>
-<!-- typed -->
-<script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
-
+<!-- modaal -->
+<link rel="stylesheet" href="/js/Modaal-master/dist/css/modaal.css">
+<script type="text/javascript" src="/js/Modaal-master/dist/js/modaal.min.js"></script>
 <!--ready関数-->
 
 <script>
 $(function(){
 
+ const marqueeTexts = document.querySelectorAll('.marquee-inner');
+
+marqueeTexts.forEach((marqueeText) => {
+  marqueeText.animate(
+    {
+      translate: [0, 'calc(-100% - 1rem)']
+    },
+    {
+      duration: 20000,
+      iterations: Infinity
+    }
+  );
 });
+let scrollPosition = 0;
+
+$(".reserve-modal").modaal({
+    content_source: '#reservation-modal',
+    background: '#02270E',
+    overlay_opacity: '0.8',
+
+    before_open: function() {
+        scrollPosition = window.scrollY;
+    },
+
+    after_close: function() {
+        window.scrollTo(0, scrollPosition);
+    }
+});
+
+});
+
 
 </script>
 
 </head>
 
 <body>
+
 
 <header id="header">
     <nav id="nav">
@@ -65,7 +96,8 @@ $(function(){
 </section>
 
 <section class="concept-top-container">
-    <h2 class="text-center concept-top-h2-background">Be Bold, Be Classic, Be Authentic.</h2>
+    <h2 class="pc-concept-top-h2 text-center concept-top-h2-background">Be Bold, Be Classic, Be Authentic.</h2>
+    <h2 class="sp-concept-top-h2 concept-top-h2-background">Be Bold,<br>Be Classic,<br>Be Authentic.</h2>
     <h3 class="jp-font text-center concept-top-h3-background">飾らず、媚びず、正直に。</h3>
     <p class="jp-font text-center">目立つ必要はない。<br>流行っている必要もない。<br>自分に似合うものを知っている。<br>自分の好きなものを大切にしている。<br>そんな男は、自然と格好いい。<br>私たちは、髪を切ることで<br>そんな「自分らしい格好よさ」をつくります。</p>
 </section>
@@ -81,6 +113,14 @@ $(function(){
     </div>
     <div class="concept-detail-box">
         <div class="concept-detail-text">
+            <h1 class="number-font">02</h1>
+            <h2>SPACE & TIME</h2>
+            <p class="jp-font">木やレザー、アイアンを基調とした、無骨で落ち着いた空間。髪を整えるだけでなく、日常から少し離れて自分の時間を楽しめる場所をつくります。</p>
+        </div>
+        <div><img src="/img/040.png" alt="" width="590.5" height="500"></div>
+    </div>
+    <div class="concept-detail-box">
+    <div class="concept-detail-text">
             <h1 class="number-font">02</h1>
             <h2>SPACE & TIME</h2>
             <p class="jp-font">木やレザー、アイアンを基調とした、無骨で落ち着いた空間。髪を整えるだけでなく、日常から少し離れて自分の時間を楽しめる場所をつくります。</p>
@@ -144,6 +184,45 @@ $(function(){
     </ul>
     <p class="copywrite">&copy;2026&nbsp;BARBER&nbsp;CEDAR</p>
 </footer>
+
+<a href="#" class="reserve-modal">
+    <div id="reservation-btn">
+        <div class="marquee">
+            <div class="marquee-inner">reservation&nbsp;&nbsp;&nbsp;reservation&nbsp;&nbsp;&nbsp;reservation&nbsp;&nbsp;&nbsp;</div>
+            <div class="marquee-inner" aria-hidden="true">reservation&nbsp;&nbsp;&nbsp;reservation&nbsp;&nbsp;&nbsp;reservation&nbsp;&nbsp;&nbsp;</div>
+        </div>
+    </div>
+</a>
+
+<section id="reservation-modal" style="display: none;">
+    <div class="reservation-filter">
+        <div class="reservation-text-container">
+            <h2>RESERVATION</h2>
+            <p class="jp-font">ご予約はオンラインまたはお電話で承っております。</p>
+        </div>
+        <div class="reserve-btn-container">
+            <div>
+                <a href="https://beauty.hotpepper.jp/" target="_blank" rel="noopener noreferrer" class="reserve-btn" >
+                    <img src="/img/web-default.png" alt="" width="419" height="118">
+                    <span class="hover-reserve-btn">
+                        <img src="/img/web-hover.png" alt="" width="419" height="118">
+                    </span>
+                </a>
+            </div>
+            <div>
+                <a href="tel:000-0000-0000" class="reserve-btn">
+                    <img src="/img/tel-default.png" alt="" width="419" height="118">
+                    <span class="hover-reserve-btn">
+                        <img src="/img/tel-hover.png" alt="" width="419" height="118">
+                    </span>
+                </a>
+            </div>
+        </div>
+        <div>
+            <p class="jp-font jp-notice">※ご予約についてのお問い合わせは<a href="mailto:abcde@dummy" class="reservation-modal-a">こちら</a>から、個人情報の取り扱いは<a href="/privacy/index.html" class="reservation-modal-a">こちら</a>をご確認ください。</p>
+        </div>
+    </div>
+</section>
 
 </body>
 

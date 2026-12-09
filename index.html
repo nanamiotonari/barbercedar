@@ -13,8 +13,16 @@
 <script src="/js/jquery-1.11.2.min.js"></script>
 <!-- typed -->
 <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+<!-- slick -->
+<link rel="stylesheet" type="text/css" href="/js/slick-1.8.1/slick/slick.css">
+<link rel="stylesheet" type="text/css" href="/js/slick-1.8.1/slick/slick-theme.css">
+<script type="text/javascript" src="/js/slick-1.8.1/slick/slick.min.js"></script>
+<!-- modaal -->
+<link rel="stylesheet" href="/js/Modaal-master/dist/css/modaal.css">
+<script type="text/javascript" src="/js/Modaal-master/dist/js/modaal.min.js"></script>
 
 <!--ready関数-->
+
 
 <script>
 $(function(){
@@ -40,7 +48,64 @@ $(function(){
         showCursor: false,
     });
 
+    $(".sp-slick").slick({
+    centerMode: true, // スライドを中心に表示して部分的に前後のスライドが見えるように設定（奇数番号のスライドに使用）
+    centerPadding: '5%', // センターモード時のサイドパディング。見切れるスライドの幅。'px'または'%'。
+    dots: true, 
+    autoplay: true, 
+    autoplaySpeed: 2000, 
+    speed: 1000, 
+    infinite: true 
+  });
+
+ const marqueeTexts = document.querySelectorAll('.marquee-inner');
+
+marqueeTexts.forEach((marqueeText) => {
+  marqueeText.animate(
+    {
+      translate: [0, 'calc(-100% - 1rem)']
+    },
+    {
+      duration: 20000,
+      iterations: Infinity
+    }
+  );
 });
+
+let scrollPosition = 0;
+
+$(".reserve-modal").modaal({
+    content_source: '#reservation-modal',
+    background: '#02270E',
+    overlay_opacity: '0.8',
+
+    before_open: function() {
+        scrollPosition = window.scrollY;
+    },
+
+    after_close: function() {
+        window.scrollTo(0, scrollPosition);
+    }
+});
+
+
+// スクロールするとロゴ画像変更
+$(function () {
+  $(window).on("scroll", function () {
+    const sliderHeight = $("#MV").height();
+    if (sliderHeight - 30 < $(this).scrollTop()) {
+      $(".js-header").addClass("headerLogoScroll");
+    } else {
+      $(".js-header").removeClass("headerLogoScroll");
+    }
+  });
+});
+
+});
+
+
+
+
 
 </script>
 
@@ -48,14 +113,17 @@ $(function(){
 
 <body>
 
-<header id="header">
+<header id="header" class="js-header">
     <nav id="nav">
         <ul class="header-list">
             <li class="header-item">
                 <a href="/index.html">
-                    <img class="header-logo" src="/img/logo_white_fixed.png" alt="ロゴマーク" width="316" height="73">
+                    <img class="header-logo js-header -before" src="/img/logo_white_fixed.png" alt="ロゴマーク" width="316" height="73">
                 </a>
-                <div class="megamenu">
+                <a href="/index.html">
+                    <img class="header-logo js-header -after" src="/img/logo_green_fixed.png" alt="ロゴマーク" width="316" height="73">
+                </a>
+                <div class="megamenu js-header">
                     <ul class="megamenu-list">
                         <li class="meamenu-item">
                             <a href="/concept/index.html">CONCEPT</a>
@@ -161,7 +229,29 @@ $(function(){
                 </div>
             </a>
         </div>
-        <div class="stylist-main-btn">
+        <div class="sp-slick">
+            <div>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                    <img src="/img/MASATO.png" alt="" width="300" height="300">
+                </a>
+            </div>
+            <div>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                    <img src="/img/SHO.png" alt="" width="300" height="300">
+                </a>
+            </div>
+            <div>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                    <img src="/img/ASUKA.png" alt="" width="300" height="300">
+                </a>
+            </div>
+            <div>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                    <img src="/img/ALEX.png" alt="" width="300" height="300">
+                </a>
+            </div>
+        </div>
+        <div class="stylist-main-btn sp-stylist-main-btn">
             <a href="/stylist/index.html" class="main-btn">
                 <img src="/img/btn-default.png" alt="" width="60" height="60">
                 <span class="main-btn-hover">
@@ -169,7 +259,6 @@ $(function(){
                 </span>
             </a>
         </div>
-
     </div>
 </section>
 
@@ -202,6 +291,34 @@ $(function(){
                             <img src="/img/btn-hover.png" alt="" width="60" height="60">
                         </span>
                     </a>
+            </div>
+        </div>
+        <div class="sp-menu-container">
+                <h2>MENU</h2>
+                <div class="h2-line"></div>
+            <div class="sp-menu-text-container">
+                <div class="menu-text">
+                    <h3>CUT</h3>
+                    <p>&yen;5,000～</p>
+                </div>
+                <div class="menu-text">
+                    <h3>SHAVING</h3>
+                    <p>&yen;2,000～</p>
+                </div>
+                <div class="menu-text">
+                    <h3>COLOR</h3>
+                    <p>&yen;6,000～</p>
+                </div>
+                <div class="menu-text">
+                    <h3>PERM</h3>
+                    <p>&yen;7,000～</p>
+                </div>
+                <a href="/menu/index.html" class="sp-menu-btn main-btn">
+                    <img src="/img/btn-default.png" alt="" width="60" height="60">
+                    <span class="main-btn-hover">
+                        <img src="/img/btn-hover.png" alt="" width="60" height="60">
+                    </span>
+                </a>
             </div>
         </div>
     </div>
@@ -260,11 +377,65 @@ $(function(){
     <div class="top-map">
         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1620.5076967073596!2d139.6762623083046!3d35.676622959436095!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018f33a4daac783%3A0xd8feab49f3f15795!2z44CSMTUxLTAwNjYg5p2x5Lqs6YO95riL6LC35Yy66KW_5Y6f77yR5LiB55uu77yR77yY4oiS77yU!5e0!3m2!1sja!2sjp!4v1796201708314!5m2!1sja!2sjp" width="1920" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
     </div>
+    <div class="sp-shop-info-container">
+        <h2>SHOP INFO</h2>
+        <div class="h2-line"></div>
+        <div class="tb-top-map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.066449617714!2d139.67596567532328!3d35.67536577258916!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018f33a4daac783%3A0xd8feab49f3f15795!2z44CSMTUxLTAwNjYg5p2x5Lqs6YO95riL6LC35Yy66KW_5Y6f77yR5LiB55uu77yR77yY4oiS77yU!5e0!3m2!1sja!2sjp!4v1796638434015!5m2!1sja!2sjp" width="780" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <div class="sp-top-map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.066449617714!2d139.67596567532328!3d35.67536577258916!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018f33a4daac783%3A0xd8feab49f3f15795!2z44CSMTUxLTAwNjYg5p2x5Lqs6YO95riL6LC35Yy66KW_5Y6f77yR5LiB55uu77yR77yY4oiS77yU!5e0!3m2!1sja!2sjp!4v1796638434015!5m2!1sja!2sjp" width="350" height="330" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <div class="shop-info-right-container">
+            <div class="shop-info-text-container">
+                <div class="shop-info-text">
+                    <div class="shop-text-fit">
+                        <p>ADDRESS</p>
+                        <div class="p-line"></div>
+                    </div>
+                </div>
+                <p class="text-center">Nishihara Bldg. 1F<br>Nishihara 1-1-1, Shibuya-ku, Tokyo<br>〒123-4567</p>
+            </div>
+            <div class="shop-info-text-container">
+                <div class="shop-info-text">
+                    <div class="shop-text-fit">
+                        <p>PHONE</p>
+                        <div class="p-line"></div>
+                    </div>
+                </div>
+                <p>03-1234-5678</p>
+            </div>
+            <div class="shop-info-text-container">
+                <div class="shop-info-text">
+                    <div class="shop-text-fit">
+                        <p>ACCESS</p>
+                        <div class="p-line"></div>
+                    </div>
+                </div>
+                <p class="jp-font">京王新線 [ 幡ヶ谷 ] 駅 南口から徒歩5分</p>
+            </div>
+            <div class="shop-info-text-container">
+                <div class="shop-info-text">
+                    <div class="shop-text-fit">
+                        <p>OPEN HOURS</p>
+                        <div class="p-line"></div>
+                    </div>
+                </div>
+                <p class="text-center">10:00 - 20:00 <span class="jp-font">[ 最終予約受付19:00 ]</span><br>CLOSE TUESDAY</p>
+            </div>
+        </div>
+        <a href="/shop/index.html" class="sp-shop-info-btn main-btn">
+            <img src="/img/btn-default.png" alt="" width="60" height="60">
+            <span class="main-btn-hover">
+                <img src="/img/btn-hover.png" alt="" width="60" height="60">
+            </span>
+        </a>
+    </div>
 </section>
 
 <section id="reservation">
     <div class="img-filter reservation-filter">
-        <div>
+        <div class="reservation-text-container">
             <h2>RESERVATION</h2>
             <p class="jp-font">ご予約はオンラインまたはお電話で承っております。</p>
         </div>
@@ -295,12 +466,12 @@ $(function(){
 <footer id="footer">
     <div>
         <a href="/index.html">
-            <img src="/img/logo_white_fixed.png" alt="ロゴマーク" width="456" height="106" >
+            <img src="/img/logo_green_fixed.png" alt="ロゴマーク" width="456" height="106" >
         </a>
     </div>
     <div class="footer-address">
-        <h5>Nishihara Bldg. 1F</h5>
-        <h5>Nishihara 1-1-1, Shibuya-ku, Tokyo</h5>
+        <h5 class="text-center">Nishihara Bldg. 1F</h5>
+        <h5 class="text-center">Nishihara 1-1-1, Shibuya-ku, Tokyo</h5>
         <h5>〒123-4567</h5>
     </div>
     <ul>
@@ -309,6 +480,45 @@ $(function(){
     </ul>
     <p class="copywrite">&copy;2026&nbsp;BARBER&nbsp;CEDAR</p>
 </footer>
+
+<a href="#" class="reserve-modal">
+    <div id="reservation-btn">
+        <div class="marquee">
+            <div class="marquee-inner">reservation&nbsp;&nbsp;&nbsp;reservation&nbsp;&nbsp;&nbsp;reservation&nbsp;&nbsp;&nbsp;</div>
+            <div class="marquee-inner" aria-hidden="true">reservation&nbsp;&nbsp;&nbsp;reservation&nbsp;&nbsp;&nbsp;reservation&nbsp;&nbsp;&nbsp;</div>
+        </div>
+    </div>
+</a>
+
+<section id="reservation-modal" style="display: none;">
+    <div class="reservation-filter">
+        <div class="reservation-text-container">
+            <h2>RESERVATION</h2>
+            <p class="jp-font">ご予約はオンラインまたはお電話で承っております。</p>
+        </div>
+        <div class="reserve-btn-container">
+            <div>
+                <a href="https://beauty.hotpepper.jp/" target="_blank" rel="noopener noreferrer" class="reserve-btn" >
+                    <img src="/img/web-default.png" alt="" width="419" height="118">
+                    <span class="hover-reserve-btn">
+                        <img src="/img/web-hover.png" alt="" width="419" height="118">
+                    </span>
+                </a>
+            </div>
+            <div>
+                <a href="tel:000-0000-0000" class="reserve-btn">
+                    <img src="/img/tel-default.png" alt="" width="419" height="118">
+                    <span class="hover-reserve-btn">
+                        <img src="/img/tel-hover.png" alt="" width="419" height="118">
+                    </span>
+                </a>
+            </div>
+        </div>
+        <div>
+            <p class="jp-font jp-notice">※ご予約についてのお問い合わせは<a href="mailto:abcde@dummy" class="reservation-modal-a">こちら</a>から、個人情報の取り扱いは<a href="/privacy/index.html" class="reservation-modal-a">こちら</a>をご確認ください。</p>
+        </div>
+    </div>
+</section>
 
 </body>
 

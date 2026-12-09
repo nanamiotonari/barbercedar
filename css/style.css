@@ -100,6 +100,35 @@ p{
     letter-spacing: var(--letter-spacing);
 }
 
+/* レスポンシブ総合 */
+@media (width<768px) {
+
+    h1{
+        font-size: 36px;
+    }
+    
+    h2{
+        font-size: 30px;
+    }
+
+    h3{
+        font-size: 20px;
+    }
+
+    h5{
+        font-size: 16px;
+    }
+
+    p{
+        font-size: 14px;
+    }
+
+    .number-font{
+        font-size: 60px;
+    }
+
+}
+
 .jp-font{
     font-family: var(--jp-font-family);
 }
@@ -181,18 +210,67 @@ ul {
   clip-path: inset(0 0 0 0);
 }
 
+#reservation-btn{
+    position: fixed;
+    right: 40px;
+    bottom: 40px;
+    background-image: url(/img/reserve-btn.png);
+    width: 96.775px;
+    height: 96.775px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.reserve-modal:hover{
+    opacity: 0.9;
+    transition: 0.2s;
+}
+
+@media (width<700px){
+
+    #reservation-btn{
+    width: 69.125px;
+    height: 69.125px;
+    right: 20px;
+    bottom: 20px;
+    }
+
+}
+
+.marquee {
+    
+    color: var(--evergreen);
+  display: flex;
+  white-space: nowrap;
+  overflow: hidden;
+  width:75%;
+}
+
+.reservation-modal-a{
+    font-family: var(--jp-font-family);
+    text-decoration: underline;
+}
+
 
 /* header */
 #header{
     background-color: var(--evergreen);
-    max-width: 1200px;
+    width: 100%;
     margin: 0 auto;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-   
+    position: sticky;
+    top: 0;
+    z-index: 9998;
+
 }
+
 
 #nav{
     width: 100%;
@@ -264,24 +342,52 @@ nav:hover .megamenu {
     transform: scale(1, 1);
 }
 
+#header.headerLogoScroll{
+    background-color: var(--eggshell);
+    transition: background-color 0.5s ease-out;
+}
+
+.megamenu.headerLogoScroll{
+    background-color: var(--eggshell);
+    color: var(--evergreen);
+}
+
+
+.header-logo.headerLogoScroll.-before {
+  display : none;
+}
+.header-logo.-after {
+  display : none;
+}
+.header-logo.headerLogoScroll.-after {
+  display : block;
+}
+
+
 /* footer */
 
 
 #footer{
-    max-width: 1200px;
+    width: 100%;
+    background-color: var(--eggshell);
     margin: 0 auto;
     display: flex;
     flex-direction: column;
     align-items: center;
     padding-top: 50px;
+    color: var(--evergreen);
 }
 
-footer a:hover{
+#footer a{
+    color: var(--evergreen);
+}
+
+#footer a:hover{
     color: var(--golden-orange);
     transition: .3s;
 }
 
-footer img:hover{
+#footer img:hover{
     opacity: 0.8;
     transition: .3s;
 }
@@ -310,6 +416,7 @@ footer li{
 
 .copywrite{
     font-size: 10px;
+    margin-bottom: 10px;
 }
 
 /* MV */
@@ -346,6 +453,12 @@ footer li{
     background-color: var(--eggshell);    
 }
 
+@media (width<765px){
+    .main-visual h1{
+        display: none;
+    }
+}
+
 /* NEWS */
 
 #news{
@@ -356,10 +469,6 @@ footer li{
     justify-content: center;
     max-width: 1200px;
     margin: 0 auto;
-}
-
-div{
-    border: 1px solid #6fcd3c;
 }
 
 #news p{
@@ -411,12 +520,18 @@ div{
 
 @media (width<768px){
 
-    #news h3{
-        margin-bottom: 10px;
-    }
-
     .news-box p{
         margin-right: 1%;
+    }
+
+    .news-box{
+        margin: 20px auto;
+    }
+
+    .news-container{
+        flex-direction: column;
+        width: 100%;
+        gap: 0;
     }
 }
 
@@ -459,6 +574,14 @@ div{
     margin-bottom: 70px;
 }
 
+@media (width<768px){
+
+    .concept-container{
+        justify-content: center;
+    }
+
+}
+
 
 /* stylist */
 
@@ -471,6 +594,7 @@ div{
     max-width: 1200px;
     margin: 0 auto;
 }
+
 .stylist-container{
     width: 100%;
     display: flex;
@@ -479,10 +603,11 @@ div{
     align-items: center;
 }
 
-
 .stylist-img-container{
     display: flex;
+    justify-content: center;
     margin-top: 30px;
+    gap: 2%;
 }
 
 .stylist-img-container h3,
@@ -496,9 +621,9 @@ div{
     height: 300px;
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-end;
     align-items: flex-end;
-    padding: 5px;
+    padding: 45px 15px;
     box-sizing: border-box;
     overflow: hidden;
 }
@@ -569,6 +694,70 @@ div{
     align-items: center;
 }
 
+.sp-slick{
+    display: none;
+}
+
+
+
+@media (width<1200px){
+
+    .sp-slick {
+    max-width:550px;
+    margin: 100px;
+    display: block;
+
+    }
+
+    .sp-stylist-main-btn{
+        padding: 100px;
+    }
+
+    .stylist-text .h2-line{
+        margin-bottom: px;
+    }
+
+    .sp-slick img {
+    width: 100%;
+
+    }
+    .sp-slick .slick-slide {
+    box-sizing: border-box;
+    padding: 0 8px;
+    }
+
+    .sp-slick .slick-list {
+        overflow-x: hidden;
+    }
+
+    #stylist{
+        overflow-x: clip;
+        margin: 0 auto;
+    }
+
+    .stylist-img-container{
+        display: none;
+    }
+
+    .sp-slick a:hover{
+        filter:brightness(80%) sepia(50%);
+        transition: 0.3s ease;
+    }
+
+}
+@media (width<768px) {
+    .sp-slick{
+        max-width: 350px;
+        margin: 30px;
+    }
+
+    .sp-stylist-main-btn{
+        padding: 30px;
+    }
+
+
+}
+
 /* MENU */
 
 #TOP-MENU{
@@ -618,6 +807,73 @@ div{
     justify-content: center;
     align-items: center;
     gap: 35px;
+}
+
+.sp-menu-container{
+    display: none;
+}
+
+@media (width<850px) {
+    .menu-container{
+        display: none;
+    }
+
+    .sp-menu-container{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .img-filter{
+        justify-content: center;
+        align-items: center;
+    }
+
+    .sp-menu-text-container{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+        padding: 15px;
+        width: 100%;   
+    }
+
+    .menu-text{
+        display: flex;
+        justify-content: flex-end;
+        gap: 50px;
+        width: 100%;
+
+    }
+
+    .sp-menu-container .h2-line{
+        margin-bottom: 30px;
+    }
+
+    .sp-menu-btn{
+        margin-top: 45px;
+    }
+
+}
+
+@media (width<410px) {
+    
+    .menu-text{
+        display: flex;
+        justify-content: flex-end;
+
+    }
+
+    .menu-text h3{
+        font-size: 18px;
+    }
+
+    .menu-text p{
+        font-size: 18px;
+    }
+    
 }
 
 /* SHOP */
@@ -688,6 +944,74 @@ div{
 
 }
 
+.sp-shop-info-container{
+    display: none;
+}
+
+@media (width<1035px) {
+
+    #shop-info{
+        height: fit-content;
+    }
+
+    .shop-info-container{
+        display: none;
+    }
+
+    .top-map{
+        display: none;
+    }
+
+    .sp-shop-info-container{
+        max-width: 1000px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .sp-shop-info-container .h2-line{
+        margin-bottom: 30px;
+    }
+
+    .sp-top-map{
+        display: none;
+    }
+
+    .shop-info-text-container{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .shop-info-right-container{
+        width: auto;
+        margin: 20px auto;
+    }
+
+    .shop-info-text{
+        align-items: center;
+    }
+    .sp-shop-info-btn{
+        margin-bottom: 50px;
+        margin-top: 30px;
+    }
+
+}
+
+@media (width<780px) {
+    .tb-top-map{
+        display: none;
+    }
+
+    .sp-top-map{
+        display: flex;
+    }
+    
+}
+
 /* reservation */
 
 #reservation{
@@ -712,6 +1036,8 @@ div{
     padding: 5px 15px;
     margin-bottom: 20px;
 }
+
+
 
 #reservation a{
     font-family: var(--jp-font-family);
@@ -767,6 +1093,31 @@ div{
 .reserve-btn:hover .hover-reserve-btn {
   opacity: 1;
   clip-path: inset(0 0 0 0);
+}
+
+.reservation-text-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+@media (width<768px) {
+    .reserve-btn-container{
+        flex-direction: column;
+        width: 85%;
+        margin: 0 auto;
+    }
+
+    .reservation-filter{
+        padding: 20px;
+    }
+
+    .reservation-text-container h2{
+        font-size: 26px;
+    }
 }
 
 
@@ -837,6 +1188,34 @@ div{
     background-color: var(--eggshell);
     color: var(--maroon);
     padding: 5px 15px;
+}
+
+.sp-concept-top-h2{
+    display: none;
+}
+
+@media (width<768px) {
+    .pc-concept-top-h2{
+        display: none;
+    }
+
+    .sp-concept-top-h2{
+        display: block;
+    }
+
+    .concept-detail-box{
+        flex-direction: column;
+        padding: 30px;
+    }
+    .concept-detail-text{
+        width: 100%;
+    }
+
+    .concept-detail-text h2,
+    .concept-detail-text p{
+        margin-left: 0px;
+    }
+
 }
 
 /* 下層stylist */
@@ -1088,31 +1467,3 @@ div{
 }
 
 
-/* レスポンシブ総合 */
-@media (width<768px) {
-
-    h1{
-        font-size: 36px;
-    }
-    
-    h2{
-        font-size: 30px;
-    }
-
-    h3{
-        font-size: 20px;
-    }
-
-    h5{
-        font-size: 16px;
-    }
-
-    p{
-        font-size: 14px;
-    }
-
-    .number-font{
-        font-size: 60px;
-    }
-
-}
