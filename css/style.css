@@ -1125,9 +1125,6 @@ footer li{
     justify-content: center;
     align-items: center;
     gap: 20px;
-}
-
-.concept-top-container h1{
     color: var(--eggshell);
 }
 
