@@ -577,21 +577,23 @@ footer li{
 /* stylist */
 
 #stylist{
-    height: 100vh;
+    height: calc(100vh + 100px);
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    max-width: 1200px;
+    width: 100%;
     margin: 0 auto;
+    background-color: var(--eggshell);
 }
 
 .stylist-container{
-    width: 100%;
+    max-width: 1200px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+
 }
 
 .stylist-img-container{
