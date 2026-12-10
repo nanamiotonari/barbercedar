@@ -345,6 +345,17 @@ nav:hover .megamenu {
 
 /* footer */
 
+#footer-top{
+    width: 100%;
+    height: calc(100vh - 89px);
+    background-color: var(--evergreen);
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+    color: var(--eggshell);
+}
 
 #footer{
     width: 100%;
@@ -742,7 +753,7 @@ footer li{
 
 #TOP-MENU{
     background-image: url(/barbercedar/img/003.webp);
-    height: 100vh;
+    height: calc(100vh + 100px);
     width: 100%;
     background-size: cover;
     background-repeat: no-repeat;
@@ -994,6 +1005,17 @@ footer li{
 }
 
 /* reservation */
+
+
+#reservation-top{
+    background-image: url(/img/reserve-bg.webp);
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    color: var(--eggshell);
+}
+
 
 #reservation{
     background-image: url(/barbercedar/img/reserve-bg.webp);
@@ -1614,4 +1636,40 @@ footer li{
     transform-origin: bottom;
     transform: scaleY(0);
   }
+}
+
+
+#TOP-CONCEPT,
+#stylist,
+#TOP-MENU,
+#shop-info,
+#reservation-top,
+#footer-top
+ {
+    position: sticky;
+    top: 0;
+}
+
+#TOP-CONCEPT {
+    z-index: 1;
+}
+
+#stylist {
+    z-index: 2;
+}
+
+#TOP-MENU {
+    z-index: 3;
+}
+
+#shop-info {
+    z-index: 4;
+}
+
+#reservation-top {
+    z-index: 5;
+}
+
+#footer-top{
+    z-index: 6;
 }

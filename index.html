@@ -94,6 +94,52 @@ $(".reserve-modal").modaal({
     $('body').addClass('appear');
    });
 
+       const $btn = $("#reservation-btn");
+    const $reservation = $("#reservation-top");
+
+    // fixed時の画面下部からの距離を最初に取得
+    const bottomSpace = parseFloat($btn.css("bottom")) || 40;
+
+    function updateReservationBtn() {
+
+        const scrollTop = $(window).scrollTop();
+        const windowHeight = $(window).height();
+
+        const reservationTop = $reservation.offset().top;
+        const btnHeight = $btn.outerHeight();
+
+        // ボタンの下端が#reservationに到達する位置
+        const btnBottom = scrollTop + windowHeight - bottomSpace;
+
+        if (btnBottom >= reservationTop) {
+
+            // #reservationの直前で停止
+            const $parent = $btn.offsetParent();
+            const parentTop = $parent.offset() ? $parent.offset().top : 0;
+
+            $btn.css({
+                position: "absolute",
+                top: reservationTop - btnHeight - parentTop,
+                bottom: "auto"
+            });
+
+        } else {
+
+            // #reservationに到達するまでは画面右下に固定
+            $btn.css({
+                position: "fixed",
+                top: "auto",
+                bottom: bottomSpace
+            });
+
+        }
+    }
+
+    $(window).on("scroll resize", updateReservationBtn);
+
+    // 初期表示時にも判定
+    updateReservationBtn();
+
 });
 
 
@@ -424,7 +470,7 @@ $(".reserve-modal").modaal({
     </div>
 </section>
 
-<section id="reservation">
+<section id="reservation-top">
     <div class="img-filter reservation-filter">
         <div class="reservation-text-container">
             <h2>RESERVATION</h2>
@@ -454,7 +500,7 @@ $(".reserve-modal").modaal({
     </div>
 </section>
 
-<footer id="footer">
+<footer id="footer-top">
     <div>
         <a href="/barbercedar/index.html">
             <img src="/barbercedar/img/logo_white_fixed.webp" alt="ロゴマーク" width="456" height="106" >
